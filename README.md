@@ -1,5 +1,20 @@
 # BEST-Robotics-Interactive-2022
 
+## Overview
+A Robot Simulator for the BEST Robotics Interactive 2022 exhibit.
+
+## Built With
+Unity, Blender, and Paint.net
+
+## How to Run
+Add project to unity and ensure the proper version is installed, joystick is required to run the interactive.
+
+## Features
+- Simulates a being a robot that is tasked with controlling another robot on a rail that does organizing inventory.
+
+## Screenshots
+[Link to Website](https://www.ethanboen.com/) 
+
 ## License
 
 This repository is licensed under the MIT License for all original code and original assets.
